@@ -1,0 +1,890 @@
+@use "variables" as *;
+@use "mixins" as *;
+@import url(https://db.onlinewebfonts.com/c/116af611cbcd9e4bada60b4e700430c1?family=Avenir+Light);
+@import url(https://db.onlinewebfonts.com/c/6dd2f2510b4a00a5461b2455928209c2?family=Brandon+Grot+W01+Light);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  transition: all 0.3s;
+}
+
+p {
+  @include avenir(16px, black);
+}
+h2 {
+  @include brandon(36px, black);
+}
+h3 {
+  @include avenir(18px, black);
+}
+
+.burger {
+  display: none;
+  width: 22px;
+  height: 20px;
+  .line {
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: white;
+  }
+  .mid-line {
+    margin: 7px 0;
+  }
+  @media (max-width: 1281px) {
+    display: block;
+    cursor: pointer;
+  }
+}
+
+.burger-modal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: $primarycolor;
+  @include justify-flex(center);
+  flex-direction: column;
+  display: none;
+
+  .header-burger {
+    padding: 0 20px;
+    width: 100%;
+    min-height: 82px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    @include justify-flex(space-between);
+
+    @media (max-width: 500px) {
+      height: 150px;
+      padding: 0 10%;
+    }
+
+    .close-btn {
+      @include avenir(35px, white);
+      font-weight: 500;
+      border: none;
+      background: none;
+      cursor: pointer;
+      position: relative;
+      bottom: 5px;
+      width: 50px;
+      height: 50px;
+    }
+
+    .log-in {
+      margin: 10px 0 24px 20px;
+      padding: 6px 7px;
+      border: none;
+      background-color: transparent;
+      color: white;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+
+      .icon {
+        padding: 0 7px;
+
+        svg {
+          height: 36px;
+          width: 36px;
+          fill: white;
+
+          @media (max-width: 500px) {
+            height: 26px;
+            width: 26px;
+          }
+        }
+      }
+
+      .log-in-text {
+        padding: 0px 7px;
+        @include avenir(26px, white);
+
+        @media (max-width: 500px) {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+
+  .main-burger {
+    @media (max-height: 700px) {
+      a {
+        font-size: 16px;
+      }
+      li {
+        margin: 0 !important;
+      }
+    }
+    @media (max-width: 500px) {
+      .burger-nav-items {
+        text-align: center;
+      }
+      li {
+        width: 207px;
+      }
+    }
+
+    ul {
+      max-height: 1000px;
+      min-height: 500px;
+      align-content: center;
+    }
+    li {
+      list-style-type: none;
+      @include avenir(46px, white);
+      height: 55px;
+      margin-top: 20px;
+      align-content: center;
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      padding: 0 15px;
+    }
+  }
+}
+
+.modal-login {
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  @include justify-flex(center);
+  display: none;
+  background-color: white;
+
+  .header-login {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    .close-btn {
+      @include avenir(35px, black);
+      font-weight: 500;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+  }
+  .main-login {
+    text-align: center;
+    h3 {
+      @include brandon(48px, black);
+      font-weight: 400;
+      line-height: 1.25;
+    }
+    p {
+      @include avenir(16px, black);
+      line-height: 1.5;
+      margin-top: 24px;
+
+      @media (max-width: 768px) {
+        width: 272px;
+      }
+    }
+    .log-in-main-btn {
+      cursor: pointer;
+      background: none;
+      border: none;
+      background-color: black;
+      width: 190px;
+      height: 48px;
+      @include avenir(16px, white);
+      font-weight: 900;
+      margin-top: 44px;
+    }
+  }
+}
+
+// ნავიგაციაის კონტეინერი header
+.header {
+  z-index: 999;
+  padding: 0 80px;
+  @include justify-flex(center);
+  background-color: $primarycolor;
+  max-height: 74px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: 0.5s;
+
+  @media (max-width: 768px) {
+    padding: 0 40px;
+    min-height: 82px;
+
+    h1 {
+      padding-top: 20px;
+    }
+    .burger {
+      padding-top: 7px;
+    }
+  }
+
+  // კომპანიის ლოგო/სახელი კონტეინერი
+  .logo-container {
+    min-width: 210px;
+    margin: 21px 0 29px;
+    // კომპანიის ლგოო/სახელისთვის
+    h1,
+    a {
+      @include avenir(20px, white);
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+  }
+  // ნავიგაციის ლინკების კონტეინერი
+  .nav-items {
+    gap: 7px;
+    width: 100%;
+    @include justify-flex(flex-end);
+
+    ul {
+      @include justify-flex(space-between);
+      margin: 20px 0 32px;
+    }
+
+    li {
+      list-style-type: none;
+      @include avenir(16px, white);
+      @media (max-width: 1281px) {
+        display: none;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      padding: 0 15px;
+      &:hover {
+        color: #8cbcdb;
+      }
+    }
+
+    // შესვლის ღილაკი
+    .log-in {
+      margin: 10px 0 24px 20px;
+      padding: 6px 7px;
+      border: none;
+      background-color: transparent;
+      color: white;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+
+      &:hover .log-in-text {
+        color: #8cbcdb;
+      }
+
+      .icon {
+        padding: 0 7px;
+
+        svg {
+          height: 26px;
+          width: 26px;
+          fill: white;
+        }
+      }
+
+      .log-in-text {
+        padding: 0px 7px;
+        @include avenir(16px, white);
+      }
+      @media (max-width: 1281px) {
+        display: none;
+      }
+    }
+  }
+}
+
+// კონტაქტის სექცია
+.contacts {
+  @include justify-flex(center);
+  flex-direction: column;
+  background-color: $primarycolor;
+
+  @media (max-width: 492px) {
+    h2 {
+      text-align: center;
+    }
+  }
+
+  // სექციაში h2 ს
+  h2 {
+    margin: 75px 0 47px;
+    @include brandon(36px, white);
+    font-weight: 700;
+  }
+}
+
+// ფორმა
+form {
+  @include justify-flex(space-between);
+  width: 74vw;
+  max-width: 980px;
+  padding: 24px;
+  flex-wrap: wrap;
+  flex: 1 1 49%;
+  row-gap: 24px;
+
+  @media (max-width: 768px) {
+    @include justify-flex(center);
+    flex-wrap: wrap;
+    flex-direction: column;
+    .form-type {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 492px) {
+    width: 100%;
+  }
+}
+
+// ფორმებისთვის ეკრანის ნახევარი + დაშორება 2%
+.form-type {
+  min-width: 49%;
+
+  // name + surname + email + subject
+  label {
+    display: block;
+    @include avenir(18px, white);
+    margin-bottom: 8px;
+
+    &:has(+ input:required):after {
+      content: " *";
+      color: white;
+    }
+  }
+  // name + surname + email + subject
+  input {
+    min-width: 100%;
+    height: 41.2px;
+    background-color: $primarycolor;
+    border: none;
+    border-bottom: 1px solid white;
+    padding: 8px 2px 8px 12px;
+    @include avenir(16px, white);
+
+    &:focus {
+      outline: none;
+      caret-color: white;
+    }
+  }
+
+  // ტექსტარეა
+  textarea {
+    display: block;
+    resize: none;
+    width: 100%;
+    background-color: $primarycolor;
+    border: none;
+    border-bottom: 1px solid white;
+    @include avenir(16px, white);
+    padding: 8px 12px;
+
+    &:focus {
+      outline: none;
+      caret-color: white;
+    }
+  }
+
+  // სერვისების სელექთი
+  select {
+    width: 100%;
+    height: 40.67px;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    background-color: $primarycolor;
+    border-bottom: 1px solid white;
+    @include avenir(16px, white);
+    padding-left: 18px;
+
+    option {
+      @include avenir(18px, white);
+      text-transform: uppercase;
+    }
+  }
+}
+
+// ამ კლასით სერვისებს სრული სიგანე მივეცი
+.full-area {
+  display: block;
+  min-width: 100%;
+}
+// მთავარი კონტეინერი დროის დასანიშნად
+.date-container {
+  width: 100%;
+}
+
+// თარიღის სათაური
+h4 {
+  margin: 0 0 8px;
+  @include avenir(18px, white);
+}
+// კონტეინერი დღის ასარჩევის
+.date-picker {
+  @include justify-flex(center);
+  width: 100%;
+  flex-direction: column;
+  // კონტეინერი
+  .upper-part {
+    @include justify-flex(space-between);
+    width: 100%;
+    //  ისრები მარცნივ/მარჯვნივ
+    svg {
+      width: 24px;
+      height: 24px;
+      color: white;
+      cursor: pointer;
+
+      &:hover {
+        color: darken(white, $amount: 30%);
+      }
+    }
+    // შუაში თარიღი
+    p {
+      margin: 0 24px;
+      @include avenir(18px, white);
+    }
+  }
+}
+// ქვედა ნაწილი
+.bottom-part {
+  width: 100%;
+  display: flex;
+
+  // კონტეინერი თარიღის ასარჩევად
+  .date-day {
+    text-align: center;
+    flex: 1 1 auto;
+
+    // კვირის დღეებისთვის
+    p {
+      padding: 20px 0 16px;
+      @include avenir(18px, white);
+    }
+
+    // დღის არჩევის თარიღებისთვის
+    label {
+      display: inline-block;
+      @include avenir(18px, white);
+      width: 43.71px;
+      height: 43.71px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      // ლეიბლს შეეცვალოს რომლის ინპუტი გათიშულია
+      &:has(+ input:disabled) {
+        color: darken(white, 40%);
+        cursor: default;
+      }
+
+      // ლეიბლს შეეცვალოს რომლის ინპუტს current კლასი აქვს
+      &:has(+ .current) {
+        background-color: white;
+        color: $primarycolor;
+      }
+
+      // ლეიბლის ჰოვერზე შეეცვალოს რომლის ინპუტს active კლასი აქვს
+      &:has(+ .active):hover {
+        background-color: lighten($primarycolor, 6%);
+      }
+
+      // ლეიბლის ქვემოთ წერტილი
+      &:has(+ .active)::after {
+        content: ".";
+        position: relative;
+        left: -20%;
+        top: 0;
+        width: 2px;
+        height: 2px;
+        color: white;
+      }
+    }
+
+    // წერტილები დავმალეთ
+    input[type="radio"] {
+      display: none;
+    }
+  }
+}
+
+.display-none {
+  display: none;
+}
+
+// საათების არჩევის მთავარი კონტეინერი
+.time-zone {
+  p {
+    @include avenir(18px, white);
+  }
+  .current-day {
+    padding-bottom: 12px;
+  }
+  // ზედა ტექსტისთვის
+  .time-zone-text {
+    margin: 20px 0 24px;
+    p {
+      display: block;
+    }
+  }
+
+  h3 {
+    padding-bottom: 12px;
+  }
+
+  input[type="radio"] {
+    display: none;
+  }
+
+  .form-type-flex {
+    @include justify-flex(space-between);
+    gap: 16px;
+    flex: 1 1 49%;
+    flex-wrap: wrap;
+
+    @media (max-width: 1150px) {
+      @include justify-flex(center);
+    }
+  }
+
+  .form-type {
+    border: 1px solid white;
+    padding: 8px;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover {
+      border-color: darken(white, 30%);
+    }
+
+    label {
+      margin: 0;
+      cursor: pointer;
+    }
+  }
+
+  // იხილე მეტი-ს ღილაკი
+  .click-more {
+    border: 0;
+    text-decoration: underline;
+    background: transparent;
+    @include avenir(18px, white);
+    cursor: pointer;
+  }
+}
+// submit ღილაკის მტავარი კონტეინერი
+.btn-container {
+  width: 100%;
+}
+
+input[type="submit"] {
+  display: flex;
+  justify-self: end;
+  width: 40%;
+  padding: 11px 15px;
+  background-color: white;
+  border: 1px solid white;
+  @include avenir(16px, black);
+  cursor: pointer;
+  transition: 0.3s;
+
+  @media (max-width: 492px) {
+    width: 100%;
+  }
+
+  &:hover {
+    background-color: transparent;
+    color: white;
+  }
+}
+
+// ლოკაცია
+.location {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 28px 0 56px;
+
+  .map {
+    width: 938px;
+    height: 280px;
+    margin: 0px 20px;
+  }
+}
+
+.contact-us {
+  width: 64px;
+  height: 64px;
+  background-color: $primarycolor;
+  fill: white;
+  @include justify-flex(center);
+  cursor: pointer;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  box-shadow: 0 0 3px 0 hsla(0, 1.4%, 71%, 0.5);
+
+  @media (max-width: 615px) {
+    border-radius: 100%;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+  }
+}
+
+// contact us modal
+.contact-us-modal {
+  width: 340px;
+  height: 600px;
+  flex-direction: column;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  display: none;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    right: 0;
+
+    .modal-footer {
+      height: 60px;
+    }
+
+    form {
+      flex-direction: row;
+    }
+
+    .emoji {
+      display: none;
+    }
+  }
+
+  .modal-header {
+    padding: 0 12px 0 20px;
+    @include justify-flex(space-between);
+    width: 100%;
+    height: 80px;
+    background-color: $primarycolor;
+
+    h3 {
+      @include avenir(19px, white);
+      font-weight: 900;
+    }
+
+    p {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      color: white;
+      font-weight: 100;
+    }
+
+    .active-cticle {
+      border-radius: 100%;
+      margin-right: 4px;
+      width: 12px;
+      height: 12px;
+      background-color: #43b72a;
+      border: 2px solid $primarycolor;
+    }
+
+    .active-text {
+      display: flex;
+      align-items: center;
+    }
+    .close-btn-sprt {
+      border: none;
+      background-color: transparent;
+      @include avenir(24px, white);
+      font-weight: 300;
+      cursor: pointer;
+    }
+  }
+  .modal-main {
+    background-color: #e6ebef;
+    width: 100%;
+    height: 100%;
+    padding: 0 20px 20px 20px;
+  }
+  .modal-footer {
+    width: 100%;
+    height: 60px;
+    padding: 18px 20px;
+    background-color: white;
+
+    #files-modal-sprt,
+    #files-modal-sprt01,
+    #files-modal-sprt02,
+    #files-modal-sprt03,
+    #files-modal-sprt04 {
+      display: none;
+    }
+    form {
+      width: 100%;
+      padding: 0;
+      flex-wrap: nowrap;
+
+      svg {
+        fill: #8894ab;
+        margin: 4px;
+        cursor: pointer;
+      }
+
+      label svg {
+        rotate: 45deg;
+      }
+      input {
+        border: none;
+        @include avenir(16px, black);
+        flex: 1;
+        margin-right: 15px;
+        &::placeholder {
+          @include avenir(16px, black);
+          font-weight: 400;
+        }
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+  }
+}
+
+footer {
+  height: 377px;
+  display: flex;
+  text-align: start;
+  background-color: $footercolor;
+
+  .left-footer {
+    flex: 1;
+    justify-items: center;
+
+    a {
+      text-decoration: none;
+      color: white;
+      h1 {
+        @include avenir(20px, white);
+        margin: 46px 0 25px;
+      }
+    }
+
+    p {
+      @include avenir(16px, white);
+
+      a {
+        text-decoration: none;
+        @include avenir(16px, white);
+      }
+    }
+  }
+
+  .mid-footer {
+    flex: 1;
+    justify-items: end;
+    .text-center-container {
+      width: 55%;
+    }
+    h3 {
+      margin: 51px 0 17px;
+      @include avenir(20px, white);
+    }
+    li {
+      list-style-type: none;
+      height: 32px;
+      a {
+        text-decoration: none;
+        @include avenir(16px, white);
+        &:hover {
+          color: #8cbcdb;
+        }
+      }
+    }
+  }
+
+  .right-footer {
+    flex: 1;
+    justify-items: center;
+    h3 {
+      margin: 51px 0 17px;
+      @include avenir(20px, white);
+    }
+    p {
+      @include avenir(14px, white);
+      a {
+        @include avenir(14px, white);
+      }
+    }
+  }
+
+  @media (max-width: 615px) {
+    flex-direction: column;
+    height: 100%;
+    text-align: start;
+
+    .left-footer {
+      h1 {
+        margin-top: 38px !important;
+      }
+    }
+
+    .mid-footer {
+      display: none;
+    }
+
+    .right-footer {
+      min-height: 224px;
+      h3 {
+        margin-bottom: 10px !important;
+        margin-top: 30px !important;
+      }
+      .social-icon {
+        width: 100%;
+        height: 40px;
+      }
+    }
+  }
+}
+.text-center-container {
+  width: 63%;
+}
+
+.social-icon img {
+  position: relative;
+  cursor: pointer;
+  top: 0px;
+  left: -5px;
+  width: 25px;
+  height: 25px;
+  margin-bottom: 57px;
+}
+
+.social-icon a {
+  text-decoration: none;
+}
+
+.facebook {
+  margin-right: 6px;
+}
+.active {
+  @media (min-width: 1281px) {
+    top: -80px;
+  }
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../styles/projects.css" />
+    <title>Business Consulting Company Website Template | Wix</title>
+  </head>
+  <body>
+    <header class="header">
+      <!-- ნავიგაცია  -->
+      <nav class="header">
+        <!-- კომპანიის სახელი  -->
+        <div class="logo-container">
+          <a href="../index.html"><h1>James Consulting</h1></a>
+        </div>
+        <!-- ნავიგაციის ლინკები  -->
+        <div class="nav-items">
+          <ul>
+            <li>
+              <a href="./about.html">About</a>
+            </li>
+            <li>
+              <a href="../index.html#service-section">Services</a>
+            </li>
+            <li>
+              <a href="./projects.html">Projects</a>
+            </li>
+            <li>
+              <a href="./pricing.html">Plans & Pricing</a>
+            </li>
+            <li>
+              <a href="./tooltips.html">Tools & Tips</a>
+            </li>
+            <li>
+              <a href="../index.html#contact-section">Contact</a>
+            </li>
+          </ul>
+
+          <!-- შესვლის log in  -->
+          <button class="log-in log-in-btn">
+            <div class="icon">
+              <svg
+                data-bbox="0 0 50 50"
+                data-type="shape"
+                xmlns="http://www.w3.org/2000/svg"
+                width="50"
+                height="50"
+                viewBox="0 0 50 50"
+              >
+                <g>
+                  <path
+                    d="M25 48.077c-5.924 0-11.31-2.252-15.396-5.921 2.254-5.362 7.492-8.267 15.373-8.267 7.889 0 13.139 3.044 15.408 8.418-4.084 3.659-9.471 5.77-15.385 5.77m.278-35.3c4.927 0 8.611 3.812 8.611 8.878 0 5.21-3.875 9.456-8.611 9.456s-8.611-4.246-8.611-9.456c0-5.066 3.684-8.878 8.611-8.878M25 0C11.193 0 0 11.193 0 25c0 .915.056 1.816.152 2.705.032.295.091.581.133.873.085.589.173 1.176.298 1.751.073.338.169.665.256.997.135.515.273 1.027.439 1.529.114.342.243.675.37 1.01.18.476.369.945.577 1.406.149.331.308.657.472.98.225.446.463.883.714 1.313.182.312.365.619.56.922.272.423.56.832.856 1.237.207.284.41.568.629.841.325.408.671.796 1.02 1.182.22.244.432.494.662.728.405.415.833.801 1.265 1.186.173.154.329.325.507.475l.004-.011A24.886 24.886 0 0 0 25 50a24.881 24.881 0 0 0 16.069-5.861.126.126 0 0 1 .003.01c.172-.144.324-.309.49-.458.442-.392.88-.787 1.293-1.209.228-.232.437-.479.655-.72.352-.389.701-.78 1.028-1.191.218-.272.421-.556.627-.838.297-.405.587-.816.859-1.24a26.104 26.104 0 0 0 1.748-3.216c.208-.461.398-.93.579-1.406.127-.336.256-.669.369-1.012.167-.502.305-1.014.44-1.53.087-.332.183-.659.256-.996.126-.576.214-1.164.299-1.754.042-.292.101-.577.133-.872.095-.89.152-1.791.152-2.707C50 11.193 38.807 0 25 0"
+                  ></path>
+                </g>
+              </svg>
+            </div>
+            <span class="log-in-text">Log In</span>
+          </button>
+        </div>
+
+        <!-- burger menu -->
+        <div class="burger">
+          <div class="line"></div>
+          <div class="line mid-line"></div>
+          <div class="line"></div>
+        </div>
+
+        <!-- burger modal  -->
+        <div class="burger-modal">
+          <div class="header-burger">
+            <!-- შესვლის log in  -->
+            <button class="log-in log-in-btn">
+              <div class="icon">
+                <svg
+                  data-bbox="0 0 50 50"
+                  data-type="shape"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                >
+                  <g>
+                    <path
+                      d="M25 48.077c-5.924 0-11.31-2.252-15.396-5.921 2.254-5.362 7.492-8.267 15.373-8.267 7.889 0 13.139 3.044 15.408 8.418-4.084 3.659-9.471 5.77-15.385 5.77m.278-35.3c4.927 0 8.611 3.812 8.611 8.878 0 5.21-3.875 9.456-8.611 9.456s-8.611-4.246-8.611-9.456c0-5.066 3.684-8.878 8.611-8.878M25 0C11.193 0 0 11.193 0 25c0 .915.056 1.816.152 2.705.032.295.091.581.133.873.085.589.173 1.176.298 1.751.073.338.169.665.256.997.135.515.273 1.027.439 1.529.114.342.243.675.37 1.01.18.476.369.945.577 1.406.149.331.308.657.472.98.225.446.463.883.714 1.313.182.312.365.619.56.922.272.423.56.832.856 1.237.207.284.41.568.629.841.325.408.671.796 1.02 1.182.22.244.432.494.662.728.405.415.833.801 1.265 1.186.173.154.329.325.507.475l.004-.011A24.886 24.886 0 0 0 25 50a24.881 24.881 0 0 0 16.069-5.861.126.126 0 0 1 .003.01c.172-.144.324-.309.49-.458.442-.392.88-.787 1.293-1.209.228-.232.437-.479.655-.72.352-.389.701-.78 1.028-1.191.218-.272.421-.556.627-.838.297-.405.587-.816.859-1.24a26.104 26.104 0 0 0 1.748-3.216c.208-.461.398-.93.579-1.406.127-.336.256-.669.369-1.012.167-.502.305-1.014.44-1.53.087-.332.183-.659.256-.996.126-.576.214-1.164.299-1.754.042-.292.101-.577.133-.872.095-.89.152-1.791.152-2.707C50 11.193 38.807 0 25 0"
+                    ></path>
+                  </g>
+                </svg>
+              </div>
+              <span class="log-in-text">Log In</span>
+            </button>
+            <!-- x btn  -->
+            <button class="close-btn">&times;</button>
+          </div>
+          <div class="main-burger">
+            <nav class="burger-nav-items">
+              <ul>
+                <li>
+                  <a href="./about.html">About</a>
+                </li>
+                <li>
+                  <a href="../index.html#service-section">Services</a>
+                </li>
+                <li>
+                  <a href="./projects.html">Projects</a>
+                </li>
+                <li>
+                  <a href="./pricing.html">Plans & Pricing</a>
+                </li>
+                <li>
+                  <a href="./tooltips.html">Tools & Tips</a>
+                </li>
+                <li>
+                  <a href="../index.html#contact-section">Contact</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </nav>
+      <!-- log in modal  -->
+      <div class="modal-login" id="modal-01">
+        <div class="header-login">
+          <button class="close-btn log-in-btn">&times;</button>
+        </div>
+        <div class="main-login">
+          <h3>Demo mode</h3>
+          <p>To make this template yours, start editing it.</p>
+          <button class="log-in-main-btn log-in-btn">OK</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="projects-section">
+        <h2>PROJECTS</h2>
+        <!-- card 01 -->
+        <div class="card-gallery">
+          <div class="two-in-one">
+            <div class="card">
+              <img src="../images/project-01.avif" alt="Project1" />
+              <h3>Project 1</h3>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                It’s easy. Just click “Edit Text” or double click me to add your
+                own content and make changes to the font. I’m a great place for
+                you to tell a story and let your users know a little more about
+                you.
+              </p>
+            </div>
+            <!-- card 02  -->
+            <div class="card">
+              <img src="../images/project-02.avif" alt="Project2" />
+              <h3>Project 2</h3>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                It’s easy. Just click “Edit Text” or double click me to add your
+                own content and make changes to the font. I’m a great place for
+                you to tell a story and let your users know a little more about
+                you.
+              </p>
+            </div>
+          </div>
+          <!-- card 03 -->
+          <div class="two-in-one">
+            <div class="card">
+              <img src="../images/project-03.avif" alt="Project3" />
+              <h3>Project 3</h3>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                It’s easy. Just click “Edit Text” or double click me to add your
+                own content and make changes to the font. I’m a great place for
+                you to tell a story and let your users know a little more about
+                you.
+              </p>
+            </div>
+            <!-- card 04 -->
+            <div class="card">
+              <img src="../images/project-04.avif" alt="Project4" />
+              <h3>Project 4</h3>
+              <p>
+                I'm a paragraph. Click here to add your own text and edit me.
+                It’s easy. Just click “Edit Text” or double click me to add your
+                own content and make changes to the font. I’m a great place for
+                you to tell a story and let your users know a little more about
+                you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- კონტაქტების სექცია  -->
+      <section class="contacts">
+        <h2>GET A FREE CONSULTATION</h2>
+
+        <form>
+          <!-- სახელი  -->
+          <div class="form-type">
+            <label for="fname03">First name</label>
+            <input type="text" name="fname03" id="fname03" required />
+          </div>
+          <!-- გვარი  -->
+          <div class="form-type">
+            <label for="lname03">Last name</label>
+            <input type="text" name="lname03" id="lname03" required />
+          </div>
+          <!-- ემაილი  -->
+          <div class="form-type">
+            <label for="email03">Email</label>
+            <input type="email" name="email03" id="email03" required />
+          </div>
+          <!-- მიზანი-მიზეზი-დანიშნულება -->
+          <div class="form-type">
+            <label for="subject03">Subject</label>
+            <input type="text" name="subject03" id="subject03" />
+          </div>
+          <!-- ტექსტი მესიჯი -->
+          <div class="form-type full-area">
+            <label for="message03">Message</label>
+            <textarea name="message" id="message03" rows="3"></textarea>
+          </div>
+          <!-- სერვისები -->
+          <div class="form-type full-area">
+            <label for="services03">Services</label>
+            <select name="services" id="services03">
+              <option selected disabled hidden></option>
+              <option value="consultation">free consultation</option>
+              <option value="proect-mng">project managment</option>
+              <option value="opt-consulting">operational consulting</option>
+              <option value="coop-strategy">corporate strategy</option>
+            </select>
+          </div>
+          <!-- დღის არჩევა -->
+          <h4>Schedule an appointment</h4>
+          <div class="date-container">
+            <div class="date-picker">
+              <div class="upper-part">
+                <!-- left arrow  -->
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  width="24"
+                  height="24"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M15.0729595,5 L15.7800663,5.70710678 L9.41020654,12.074 L15.7800663,18.4363861 L15.0729595,19.1434929 L7.99920654,12.077895 L8.00220654,12.074 L8,12.0717464 L15.0729595,5 Z"
+                  ></path>
+                </svg>
+                <!-- ტექსტი  -->
+                <p>Aug - Sep 2025</p>
+                <!-- right arrow  -->
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  width="24"
+                  height="24"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M8.70710678,4.99810828 L15.068,11.3651083 L15.0722115,11.3620693 L15.7793183,12.0691761 L15.776,12.0721083 L15.7782433,12.0758831 L15.0711365,12.7829899 L15.069,12.7801083 L8.70710678,19.1434929 L8,18.4363861 L14.361,12.0721083 L8,5.70521506 L8.70710678,4.99810828 Z"
+                  ></path>
+                </svg>
+              </div>
+              <!-- ქვედა ნაწილი კალენდრის იმიტაცია  -->
+              <div class="bottom-part">
+                <div class="date-day">
+                  <p>Sun</p>
+                  <label for="sun03">31</label>
+                  <input type="radio" name="day" id="sun03" disabled />
+                </div>
+                <div class="date-day">
+                  <p>Mon</p>
+                  <label for="mon03">1</label>
+                  <input type="radio" name="day" id="mon03" disabled />
+                </div>
+                <div class="date-day">
+                  <p>Tue</p>
+                  <label for="tue03">2</label>
+                  <input type="radio" name="day" id="tue03" class="current" />
+                </div>
+                <div class="date-day">
+                  <p>Wed</p>
+                  <label for="wed03">3</label>
+                  <input type="radio" name="day" id="wed03" class="active" />
+                </div>
+                <div class="date-day">
+                  <p>Thu</p>
+                  <label for="thu03">4</label>
+                  <input type="radio" name="day" id="thu03" class="active" />
+                </div>
+                <div class="date-day">
+                  <p>Fri</p>
+                  <label for="fri03">5</label>
+                  <input type="radio" name="day" id="fri03" class="active" />
+                </div>
+                <div class="date-day">
+                  <p>Sat</p>
+                  <label for="sat03">6</label>
+                  <input type="radio" name="day" id="sat03" class="active" />
+                </div>
+              </div>
+            </div>
+            <!--  -->
+            <!-- დროის არჩევა საათების -->
+            <div class="time-zone">
+              <div class="time-zone-text">
+                <p>Time zone: Central European Summer Time (GMT+2)</p>
+                <p>Phone call</p>
+              </div>
+              <p class="current-day">Tuesday, Sep 2</p>
+              <!--  -->
+              <div class="form-type-flex">
+                <div class="form-type">
+                  <label for="first-opt03">8:00 PM - 8:30 PM</label>
+                  <input type="radio" id="first-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type">
+                  <label for="second-opt03"> 8:30 PM - 9:00 PM</label>
+                  <input type="radio" id="second-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type">
+                  <label for="third-opt03"> 9:00 PM - 9:30 PM</label>
+                  <input type="radio" id="third-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type">
+                  <label for="forth-opt03"> 9:30 PM - 10:00 PM</label>
+                  <input type="radio" id="forth-opt03" name="time" />
+                </div>
+                <div class="form-type display-none">
+                  <label for="fifth-opt03">10:00 PM - 10:30 PM</label>
+                  <input type="radio" id="fifth-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type display-none">
+                  <label for="sixth-opt03"> 10:30 PM - 11:00 PM</label>
+                  <input type="radio" id="sixth-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type display-none">
+                  <label for="seven-opt03"> 11:00 PM - 11:30 PM</label>
+                  <input type="radio" id="seven-opt03" name="time" />
+                </div>
+                <!--  -->
+                <div class="form-type display-none">
+                  <label for="eigth-opt03"> 11:30 PM - 12:00 AM</label>
+                  <input type="radio" id="eight-opt03" name="time" />
+                </div>
+              </div>
+              <p class="click-more">Show more slots</p>
+            </div>
+          </div>
+          <!-- ღილაკი  -->
+          <div class="btn-container">
+            <input type="submit" value="Submit" id="submit03" />
+          </div>
+        </form>
+        <!-- მაპი  -->
+        <div class="location">
+          <iframe
+            class="map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21299.36424166134!2d17.099933875106586!3d48.14069733637586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476c8943cc406087%3A0x3908fd1516ed8358!2sJOHNSON%20CONTROLS%20INTERNATIONAL%20spol.%20Ltd.!5e0!3m2!1sen!2ssk!4v1756842800166!5m2!1sen!2ssk"
+            width="800"
+            height="600"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <div class="contact-us">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          style="
+            border-radius: 0px;
+            fill: rgb(255, 255, 255);
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
+          "
+        >
+          <path
+            d="M16 2C8.28 2 2 7.8 2 14.93a12.144 12.144 0 001.696 6.15l-1.668 7.51A1.16 1.16 0 003.63 29.9l6.914-3.072A14.835 14.835 0 0016 27.861c7.72 0 14-5.8 14-12.93S23.72 2 16 2zm4.508 16.32h-9.016a1.16 1.16 0 010-2.32h9.016a1.16 1.16 0 010 2.32zm0-4.638h-9.016a1.16 1.16 0 010-2.318h9.016a1.16 1.16 0 110 2.318z"
+            fill-rule="nonzero"
+          ></path>
+        </svg>
+      </div>
+
+       <div class="contact-us-modal">
+        <div class="modal-header">
+          <div class="column">
+            <h3>Let's Chat!</h3>
+            <div class="active-text">
+              <div class="active-cticle"></div>
+              <p>We’ll reply as soon as we can</p>
+            </div>
+          </div>
+          <button class="close-btn-sprt">&times;</button>
+        </div>
+        <div class="modal-main"></div>
+        <div class="modal-footer">
+          <form>
+            <input
+              type="text"
+              name="message-sprt"
+              id="message-sprt03"
+              placeholder="Write your message..."
+            />
+            <div class="icons">
+              <!-- emoji icon  -->
+              <svg
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="16px"
+                height="16px"
+                class="emoji"
+              >
+                <path
+                  d="M10,0a10,10,0,1,0,9.85,8.26A10,10,0,0,0,10,0Zm0,19A9,9,0,1,1,18.87,8.44,9.11,9.11,0,0,1,19,10,9,9,0,0,1,10,19Zm4.23-6.88a4.5,4.5,0,0,1-8.72,0l1-.25a3.5,3.5,0,0,0,6.78,0ZM8,8A1,1,0,1,1,7,7,1,1,0,0,1,8,8Zm6,0a1,1,0,1,1-1-1A1,1,0,0,1,14,8Z"
+                ></path>
+              </svg>
+              <!-- link svg  -->
+               <label for="files-modal-sprt03">
+                 <svg
+                 viewBox="0 0 9 23"
+                 fill="currentColor"
+                 width="7px"
+                 height="17px"
+                 >
+                 <path
+                 d="M4.5,23A4.5,4.5,0,0,1,0,18.5V4.5a4.5,4.5,0,0,1,9,0H8a3.5,3.5,0,0,0-7,0v14a3.5,3.5,0,0,0,7,0v-9a1.5,1.5,0,0,0-3,0V17H4V9.5a2.5,2.5,0,0,1,5,0v9A4.5,4.5,0,0,1,4.5,23Z"
+                 ></path>
+                </svg>
+              </label>
+              <!-- link input  -->
+              <input
+                tabindex="-1"
+                type="file"
+                accept="image/*,.doc,.docx,.ppt,.pptx,.xlsx,.xls,.pdf"
+                class="Ye4pj"
+                data-hook="file-upload-input"
+                id="files-modal-sprt03"
+              />
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+    <!-- ფუტერი -->
+    <footer>
+      <!-- მარცხენა მხარე  -->
+      <div class="left-footer">
+        <div class="text-center-container">
+          <a href="#"><h1>JAMES CONSULTING</h1></a>
+          <p>500 Terry Francine Street,</p>
+          <p>San Francisco, CA 94158</p>
+          <p>Mail: <a href="#">info@mysite.com</a></p>
+          <p>Tel: 123-456-7890</p>
+        </div>
+      </div>
+      <!-- შუა ნაწილი  -->
+      <div class="mid-footer">
+        <div class="text-center-container">
+          <h3>MENU</h3>
+          <ul>
+            <li>
+              <a href="./about.html" class="active">About</a>
+            </li>
+            <li>
+              <a href="../index.html#service-section">Services</a>
+            </li>
+            <li>
+              <a href="./projects.html">Projects</a>
+            </li>
+            <li>
+              <a href="./pricing.html">Plans & Pricing</a>
+            </li>
+            <li>
+              <a href="./tooltips.html">Tools & Tips</a>
+            </li>
+            <li>
+              <a href="../index.html#contact-section">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- მარჯვენა მხარე  -->
+      <div class="right-footer">
+        <div class="text-center-container">
+          <h3>SOCIALS</h3>
+
+          <div class="social-icon">
+            <!-- fb  -->
+            <a href="#">
+              <img
+                sizes="undefinedpx"
+                srcset="
+                  https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png 1x,
+                  https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png 2x
+                "
+                src="https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/23fd2a2be53141ed810f4d3dcdcd01fa.png"
+                alt="Facebook"
+                class="YaS0jR Tj01hh facebook"
+                style="object-fit: cover"
+              />
+            </a>
+            <!-- twitter -->
+            <a href="#">
+              <img
+                sizes="undefinedpx"
+                srcset="
+                  https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01ab6619093f45388d66736ec22e5885.png 1x,
+                  https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01ab6619093f45388d66736ec22e5885.png 2x
+                "
+                src="https://static.wixstatic.com/media/01ab6619093f45388d66736ec22e5885.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/01ab6619093f45388d66736ec22e5885.png"
+                alt="Twitter"
+                class="YaS0jR Tj01hh"
+                style="object-fit: cover"
+              />
+            </a>
+          </div>
+          <p>© 2035 by JAMES CONSULTING.</p>
+          <p>Powered and secured by <a href="#">Wix</a></p>
+        </div>
+      </div>
+    </footer>
+    <script src="../script/script.js"></script>
+  </body>
+</html>

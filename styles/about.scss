@@ -1,0 +1,231 @@
+@use "base" as *;
+@use "variables" as *;
+@use "mixins" as *;
+
+.about-section {
+  margin-top: 11%;
+  width: 100%;
+  @include justify-flex(center);
+  flex-direction: column;
+  @media (max-width: 768px) {
+    margin-top: 150px;
+  }
+
+  h2 {
+    text-align: center;
+    @include brandon(60px, $darkbluecolor);
+    letter-spacing: 0;
+    margin-bottom: 6%;
+
+    @media (max-width: 500px) {
+      font-size: 31px;
+    }
+  }
+
+  .hero-section {
+    @include justify-flex(space-between);
+    flex-wrap: nowrap;
+    width: 77%;
+
+    @media (max-width: 1380px) {
+      width: 100%;
+
+      img {
+        margin-right: 20px;
+      }
+      .for-text {
+        min-width: 280px !important;
+
+        @media (max-width: 500px) {
+          width: 292px;
+
+          p {
+            min-width: 292px !important;
+            max-width: 292px !important;
+          }
+        }
+      }
+    }
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+
+      .for-text {
+        margin: 0 !important;
+      }
+      img {
+        margin: 0;
+        margin-top: 20px;
+        max-width: none !important;
+        width: 100% !important;
+      }
+    }
+    @media (max-width: 768px) {
+      img {
+        min-width: 100% !important;
+      }
+      .letter-spacing {
+        width: 50px;
+      }
+    }
+
+    img {
+      min-width: 489px;
+      max-width: 655px;
+      width: 50%;
+      height: 634px;
+      object-fit: cover;
+      border-right: 1px solid black;
+    }
+    .for-text {
+      display: flex;
+      flex-direction: column;
+      margin-left: calc(23vw / 4);
+      min-width: 488px;
+
+      p {
+        min-width: 386px;
+        max-width: 386px;
+        line-height: 1.8em;
+      }
+
+      .letter-spacing {
+        height: 1.8em;
+        display: block;
+      }
+    }
+  }
+}
+
+.our-team {
+  margin-top: 9%;
+  width: 100%;
+  @include justify-flex(space-between);
+  flex-direction: column;
+  height: calc(777px * 2) + 200px;
+
+  @media (max-width: 1024px) {
+    height: auto;
+    .card-gallery {
+      margin-top: 40px;
+    }
+
+    .twoinone {
+      flex-direction: column;
+
+      .card {
+        width: 100%;
+        max-height: 600px;
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 500px) {
+    .card-gallery {
+      width: 100% !important;
+    }
+    .twoinone {
+      min-width: 100%;
+    }
+    .card {
+      p {
+        padding: 0 20px !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+      }
+    }
+  }
+
+  h2 {
+    text-align: center;
+    @include brandon(36px, $darkbluecolor);
+    letter-spacing: 0;
+  }
+  p {
+    text-align: center;
+    width: 300px;
+    margin: 10px;
+  }
+  .card-gallery {
+    width: 75%;
+  }
+
+  .twoinone {
+    display: flex;
+  }
+
+  .card {
+    @include justify-flex(center);
+    flex-direction: column;
+    width: 50%;
+    height: 777px;
+
+    .letter-spacing {
+      height: 2.9em;
+    }
+
+    .xs {
+      height: 1.8em;
+    }
+
+    img {
+      object-fit: cover;
+      width: 370px;
+      height: 318px;
+    }
+    h3 {
+      width: 370px;
+      @include brandon(26px, black);
+      @media (max-width: 768px) {
+        padding: 0 20px !important;
+        font-size: 21px;
+      }
+    }
+    h4 {
+      font-weight: bolder;
+      margin: 0;
+      width: 370px;
+      @include avenir(18px, $darkbluecolor);
+      font-weight: 700;
+
+      @media (max-width: 768px) {
+        padding: 0 20px !important;
+        font-size: 17px;
+      }
+    }
+    p {
+      margin: 0;
+      text-align: start;
+      width: 370px;
+      line-height: 1.8em;
+    }
+  }
+}
+
+.button-section {
+  height: 150px;
+  @include justify-flex(center);
+  align-items: center;
+
+  .cta {
+    width: 230px;
+    height: 55px;
+    background-color: white;
+    border: 1px solid $darkbluecolor;
+    @include avenir(16px, $primarycolor);
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      background-color: $primarycolor;
+      color: white;
+    }
+  }
+}

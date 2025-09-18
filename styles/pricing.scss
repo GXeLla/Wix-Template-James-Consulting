@@ -1,0 +1,163 @@
+@use "base" as *;
+@use "variables" as *;
+@use "mixins" as *;
+
+.pricing {
+  margin-top: 150px;
+  padding: 0 4%;
+  width: 100%;
+  height: 100%;
+  @include justify-flex(center);
+  flex-direction: column;
+
+  @media (max-width: 915px) {
+    .card:nth-child(1) {
+      order: 2;
+    }
+
+    .card:nth-child(2) {
+      order: 1;
+    }
+
+    .card:nth-child(3) {
+      order: 3;
+    }
+
+    .card {
+      max-width: 350px;
+      min-width: 200px !important;
+      .upper-part {
+        max-width: 350px;
+      }
+      .bottom-part {
+        max-width: 350px;
+      }
+    }
+
+    .margin {
+      text-align: center;
+      width: 90%;
+    }
+  }
+
+  h2 {
+    @include brandon(60px, $primarycolor);
+    letter-spacing: 0;
+    @media (max-width: 1080px) {
+      font-size: 31px;
+      text-align: center;
+    }
+    @media (max-width: 500px) {
+      max-width: 280px;
+    }
+  }
+  p {
+    @include avenir(16px, $primarycolor);
+    font-weight: 100;
+    padding: 2px 0;
+  }
+}
+
+.card-gallery {
+  @include justify-flex(space-evenly);
+  width: 100%;
+  gap: 30px;
+  flex: 1 1 33%;
+
+  @media (max-width: 1400px) {
+    flex-wrap: wrap;
+    height: 100%;
+  }
+
+  .card {
+    height: 671px;
+    min-width: 410px;
+    border: 1px solid #cccccc;
+    text-align: center;
+    position: relative;
+    flex-shrink: 1;
+
+    .active {
+      background-color: #e5e5e5;
+      &::after {
+        content: "Best Value";
+        padding: 5px 8px;
+        background-color: $primarycolor;
+        @include avenir(14px, $primarycolor);
+        color: white;
+        position: absolute;
+        top: -15px;
+        cursor: text;
+      }
+    }
+
+    .upper-part {
+      @include justify-flex(center);
+      flex-direction: column;
+      height: 50%;
+      padding: 30px;
+
+      h3 {
+        @include avenir(20px, $primarycolor);
+      }
+      .price {
+        @include avenir(70px, $primarycolor);
+        padding-bottom: 0px;
+
+        &:before {
+          content: "$";
+          font-size: 16px;
+          position: relative;
+          bottom: 52px;
+        }
+      }
+      p {
+        @include avenir(14px, $primarycolor);
+        padding-bottom: 26px;
+      }
+      .validation {
+        @include avenir(12px, $primarycolor);
+      }
+      button {
+        width: 294px;
+        height: 50px;
+        background-color: $primarycolor;
+        @include avenir(16px, white);
+        font-weight: 900;
+        border: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .bottom-part {
+      height: 50%;
+      width: 100%;
+      border-top: 1px solid #cccccc;
+      @include justify-flex(start);
+      flex-direction: column;
+      padding: 30px 0;
+
+      .line {
+        display: flex;
+        align-items: center;
+        padding: 9px 0;
+
+        p {
+          margin-left: 8px;
+          @include avenir(14px, black);
+        }
+      }
+    }
+  }
+}
+
+.contacts {
+  margin-top: 125px;
+}
+
+.margin {
+  margin-bottom: 70px;
+}

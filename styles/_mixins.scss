@@ -1,0 +1,23 @@
+@use "variables" as *;
+
+@mixin justify-flex($justify) {
+  display: flex;
+  justify-content: $justify;
+  align-items: center;
+}
+
+@mixin avenir($size, $color) {
+  letter-spacing: 0.02em;
+  font-size: $size;
+  font-family: "Avenir light", sans-serif;
+  font-weight: 100;
+  color: $color;
+}
+
+@mixin brandon($size, $color) {
+  letter-spacing: 0.02em;
+  font-size: $size;
+  font-family: "Brandon Grot W01 Light", sans-serif;
+  font-weight: 700;
+  color: $color;
+}
