@@ -5,7 +5,7 @@ It was built from scratch by replicating the original page layout and styles as 
 
 ## Original Template
 
-You can view the original Wix template here: [Click Here]([https://linkedin.com/in/giorgi-khelashvili-701978248](https://www.wix.com/website-template/view/html/2852?originUrl=https%3A%2F%2Fwww.wix.com%2Fwebsite%2Ftemplates%3Fcriteria%3Djames%26page%3D2&tpClick=view_button&esi=29b469df-9c54-4dda-a236-2a5c80d564a9))
+You can view the original Wix template here: [Click Here](https://www.wix.com/website-template/view/html/2852?originUrl=https%3A%2F%2Fwww.wix.com%2Fwebsite%2Ftemplates%3Fcriteria%3Djames%26page%3D2&tpClick=view_button&esi=29b469df-9c54-4dda-a236-2a5c80d564a9)
 
 ## Features
 
